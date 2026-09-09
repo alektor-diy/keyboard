@@ -8,13 +8,13 @@ reNeraの組み立て、および使用に必要な部品の一覧です。
 
 |部品|仕様・規格|数量|購入先|備考|
 |-|-|-:|-|-|
-|スイッチソケット|Kailh Choc用 / CPG135001S30|48個|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/choc-kailh-pcbsocket-10) / [遊舎工房](https://shop.yushakobo.jp/products/a01ps?variant=37665172553889)|10個単位で販売|
-|ダイオード|1N4148W / SMD|48個|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/1n4148-diode-smd-100pcs) / [遊舎工房](https://shop.yushakobo.jp/products/a0800di-02-100)|100個入り|
+|スイッチソケット|Kailh Choc用 / CPG135001S30|48個|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/choc-kailh-pcbsocket-10) / [遊舎工房](https://shop.yushakobo.jp/products/a01ps?variant=37665172553889)||
+|ダイオード|1N4148W / SMD|48個|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/1n4148-diode-smd-100pcs) / [遊舎工房](https://shop.yushakobo.jp/products/a0800di-02-100)||
 |マイコン|RP2040-Zero|2個|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/rp2040-zero-usb-c-compatible) / [遊舎工房](https://shop.yushakobo.jp/products/10947)|左右各1個|
 |ピンヘッダー / コンスルー|高さ2.5mm|16ピン分|[TALPKEYBOARD](https://shop.talpkeyboard.com/products/mac8-xb-3-2-5-20p) / [遊舎工房](https://shop.yushakobo.jp/products/31)|RP2040-Zeroに付属するピンヘッダーでも可|
 |TRRSジャック|3.5mm 4極|2個|[TALPKEYBOARD](https://shop.talpkeyboard.com/collections/trrs-parts) / [遊舎工房](https://shop.yushakobo.jp/collections/electronic-components/products/a0800tr-01-1)|左右各1個|
-|M2インサートナット|M2 / 長さ3mm|8個||ケース固定用|
-|M2低頭ネジ|M2 / 長さ3mm|8個||ケース固定用|
+|M2インサートナット|M2 / 長さ3mm|8個|[ヒロスギネット](https://www.hirosugi-net.co.jp/shop/g/g27912/)|ケース固定用|
+|M2低頭ネジ|M2 / 長さ3mm|8個|[ウィルコ（FX-0230EB）](https://wilco.jp/products/F/FX-EB.html#page3)|ケース固定用|
 
 
 
