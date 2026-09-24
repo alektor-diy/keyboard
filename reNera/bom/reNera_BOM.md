@@ -15,6 +15,7 @@ reNeraの組み立て、および使用に必要な部品の一覧です。
 |TRRSジャック|3.5mm 4極|2個|[TALPKEYBOARD](https://shop.talpkeyboard.com/collections/trrs-parts) / [遊舎工房](https://shop.yushakobo.jp/collections/electronic-components/products/a0800tr-01-1)|左右各1個|
 |M2インサートナット|M2 / 長さ3mm|8個|[ヒロスギネット](https://www.hirosugi-net.co.jp/shop/g/g27912/)|ケース固定用|
 |M2低頭ネジ|M2 / 長さ3mm|8個|[ウィルコ（FX-0230EB）](https://wilco.jp/products/F/FX-EB.html#page3)|ケース固定用|
+|ゴム足|直径8mm|8個|[Amazon](https://amzn.asia/d/07QkCnMq)|ケース底面滑り止め用|
 
 
 
